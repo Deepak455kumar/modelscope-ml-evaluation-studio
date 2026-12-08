@@ -1,0 +1,30 @@
+{
+  "name": "modelscope-ml-evaluation-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ModelScope — Local-first Machine Learning Model Evaluation & Comparison Studio",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "dependencies": {
+    "echarts": "^5.6.0",
+    "lucide-react": "^0.475.0",
+    "papaparse": "^5.5.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.0.0",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.7"
+  }
+}
